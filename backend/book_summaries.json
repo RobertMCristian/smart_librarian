@@ -1,0 +1,381 @@
+[
+  {
+    "title": "Mizerabilii",
+    "summary": "Roman monumental de Victor Hugo despre viața lui Jean Valjean, un fost ocnaș care caută mântuirea într-o societate nedreaptă.",
+    "themes": [
+      "justiție",
+      "compasiune",
+      "mântuire"
+    ]
+  },
+  {
+    "title": "Ion",
+    "summary": "Ion al Glanetașului, obsedat de pământ și statut social, sacrifică dragostea adevărată pentru avere.",
+    "themes": [
+      "lăcomie",
+      "sat românesc",
+      "dragoste"
+    ]
+  },
+  {
+    "title": "Moromeții",
+    "summary": "Povestea familiei Moromete din Câmpia Dunării, surprinzând destrămarea lumii patriarhale în fața schimbărilor istorice.",
+    "themes": [
+      "familie",
+      "tranziție socială",
+      "sat românesc"
+    ]
+  },
+  {
+    "title": "Baltagul",
+    "summary": "Roman de Mihail Sadoveanu, unde Vitoria Lipan pornește să-și caute soțul dispărut și descoperă adevărul despre moartea lui.",
+    "themes": [
+      "justiție",
+      "familie",
+      "tradiție"
+    ]
+  },
+  {
+    "title": "Enigma Otiliei",
+    "summary": "Roman de George Călinescu despre iubire, moșteniri și diferențe sociale, având-o în centru pe misterioasa Otilia.",
+    "themes": [
+      "dragoste",
+      "moștenire",
+      "societate"
+    ]
+  },
+  {
+    "title": "Pădurea spânzuraților",
+    "summary": "Roman de Liviu Rebreanu inspirat din tragedia fratelui său, despre Apostol Bologa, ofițer român confruntat cu absurditatea războiului.",
+    "themes": [
+      "război",
+      "vină",
+      "conștiință"
+    ]
+  },
+  {
+    "title": "Amintiri din copilărie",
+    "summary": "Povestiri autobiografice ale lui Ion Creangă, pline de umor și nostalgie, evocând copilăria la Humulești.",
+    "themes": [
+      "copilărie",
+      "umor",
+      "sat românesc"
+    ]
+  },
+  {
+    "title": "Divina Comedie",
+    "summary": "Dante Alighieri descrie călătoria alegorică prin Infern, Purgatoriu și Paradis, călăuzit de Virgiliu și Beatrice.",
+    "themes": [
+      "viață de apoi",
+      "mântuire",
+      "allegorie"
+    ]
+  },
+  {
+    "title": "Don Quijote",
+    "summary": "Miguel de Cervantes prezintă aventurile cavalerului visător Don Quijote și ale scutierului său Sancho Panza.",
+    "themes": [
+      "ideal vs real",
+      "umor",
+      "prietenie"
+    ]
+  },
+  {
+    "title": "Hamlet",
+    "summary": "Tragedia lui Shakespeare despre prințul Danemarcei care caută răzbunarea pentru moartea tatălui său.",
+    "themes": [
+      "răzbunare",
+      "îndoială",
+      "tragedie"
+    ]
+  },
+{
+    "title": "Dune",
+    "summary": "Frank Herbert imaginează o luptă pentru resurse, credință și destin pe planeta deșertică Arrakis.",
+    "themes": ["politică", "ecologie", "mesianism"]
+  },
+  {
+    "title": "Fundația",
+    "summary": "Isaac Asimov urmărește un plan de salvare a cunoașterii omenirii prin știința psihocronicii.",
+    "themes": ["civilizație", "istorie", "știință"]
+  },
+  {
+    "title": "Neuromantul",
+    "summary": "William Gibson lansează cyberpunk-ul cu hackeri, megacorporații și spații virtuale periculoase.",
+    "themes": ["tehnologie", "identitate", "distopie"]
+  },
+  {
+    "title": "Problema celor trei corpuri",
+    "summary": "Liu Cixin pornește un first contact tulburător care rescrie istoria și viitorul omenirii.",
+    "themes": ["contact extraterestru", "fizică", "supraviețuire"]
+  },
+  {
+    "title": "Mâna stângă a întunericului",
+    "summary": "Ursula K. Le Guin explorează genul și politica pe planeta Gethen prin ochii unui emisar uman.",
+    "themes": ["gen", "alteritate", "diplomație"]
+  },
+  {
+    "title": "Hobbitul",
+    "summary": "Bilbo Baggins pornește într-o aventură care-l transformă din om obișnuit în erou neștiut.",
+    "themes": ["curaj", "prietenie", "descoperire"]
+  },
+  {
+    "title": "Un joc al tronurilor",
+    "summary": "Intrigi și alianțe într-un regat medieval unde iernile durează o viață.",
+    "themes": ["putere", "trădare", "familie"]
+  },
+  {
+    "title": "Numele vântului",
+    "summary": "Kvothe își povestește viața: copil minune, student la magie și legendă în devenire.",
+    "themes": ["memorie", "artă", "magie"]
+  },
+  {
+    "title": "Culoarea magiei",
+    "summary": "Terry Pratchett parodiază fantasy-ul într-o lume-disc plină de umor și haos.",
+    "themes": ["satiră", "aventură", "absurd"]
+  },
+  {
+    "title": "Câinele din Baskerville",
+    "summary": "Sherlock Holmes înfruntă o legendă de familie pe mlaștinile Devonshire.",
+    "themes": ["mister", "rațiune", "superstiție"]
+  },
+  {
+    "title": "Și nu a mai rămas niciunul",
+    "summary": "Zece străini sunt chemați pe o insulă și vânați de o justiție necruțătoare.",
+    "themes": ["vină", "pedeapsă", "suspans"]
+  },
+  {
+    "title": "Fata cu un dragon tatuat",
+    "summary": "Un jurnalist și o hackeriță investighează o dispariție veche de decenii.",
+    "themes": ["corupție", "abuz", "adevăr"]
+  },
+  {
+    "title": "Fata dispărută",
+    "summary": "Un mariaj perfect se destramă într-un joc periculos al percepțiilor.",
+    "themes": ["manipulare", "media", "căsnicie"]
+  },
+  {
+    "title": "Codul lui Da Vinci",
+    "summary": "O crimă în Luvru declanșează o cursă prin istorie și simboluri secrete.",
+    "themes": ["artă", "conspirație", "religie"]
+  },
+  {
+    "title": "Tăcerea mieilor",
+    "summary": "Un tânăr agent FBI cere ajutorul unui genial criminal pentru a prinde alt monstru.",
+    "themes": ["psihologie", "rău", "control"]
+  },
+  {
+    "title": "Shining",
+    "summary": "O familie izolată într-un hotel bântuit alunecă în nebunie.",
+    "themes": ["izolare", "traumă", "supranatural"]
+  },
+  {
+    "title": "Dracula",
+    "summary": "Conte vampir din Transilvania tulbură Anglia victoriană.",
+    "themes": ["teamă", "sexualitate", "alteritate"]
+  },
+  {
+    "title": "Frankenstein",
+    "summary": "Un savant creează viață și declanșează un coșmar moral.",
+    "themes": ["responsabilitate", "știință", "singurătate"]
+  },
+  {
+    "title": "Mândrie și prejudecată",
+    "summary": "Elizabeth Bennet și Mr. Darcy luptă cu aparențele și orgoliul.",
+    "themes": ["iubire", "clasă socială", "prejudecăți"]
+  },
+  {
+    "title": "Jane Eyre",
+    "summary": "O guvernantă își apără demnitatea și libertatea într-o lume aspră.",
+    "themes": ["autoafirmare", "moralitate", "dragoste"]
+  },
+  {
+    "title": "Outlander",
+    "summary": "O asistentă din 1945 ajunge în Scoția secolului XVIII și într-o iubire imposibilă.",
+    "themes": ["călătorie în timp", "istorie", "iubire"]
+  },
+  {
+    "title": "Marele Gatsby",
+    "summary": "Visul american strălucește și se frânge în Jazz Age.",
+    "themes": ["ambitie", "deziluzie", "clasă"]
+  },
+  {
+    "title": "Hoțul de cărți",
+    "summary": "O fetiță găsește refugiu în cuvinte în Germania nazistă.",
+    "themes": ["război", "literatură", "umanitate"]
+  },
+  {
+    "title": "Toată lumina pe care nu o putem vedea",
+    "summary": "Destine paralele, oarbă și soldat, se întâlnesc în Franța ocupată.",
+    "themes": ["empatie", "supraviețuire", "soartă"]
+  },
+  {
+    "title": "Sapiens",
+    "summary": "Yuval Noah Harari povestește istoria speciei umane într-o sinteză îndrăzneață.",
+    "themes": ["evoluție", "cultură", "putere"]
+  },
+  {
+    "title": "Atomic Habits",
+    "summary": "James Clear arată cum schimbările mici produc rezultate mari.",
+    "themes": ["obiceiuri", "disciplină", "îmbunătățire"]
+  },
+  {
+    "title": "Gândire, lentă și rapidă",
+    "summary": "Daniel Kahneman explică cele două sisteme ale minții și erorile noastre.",
+    "themes": ["psihologie", "decizie", "biasuri"]
+  },
+  {
+    "title": "Educated",
+    "summary": "Tara Westover evadează din izolare prin educație și auto-descoperire.",
+    "themes": ["familie", "reziliență", "învățare"]
+  },
+  {
+    "title": "Povestea mea",
+    "summary": "Michelle Obama despre copilărie, carieră și viața la Casa Albă.",
+    "themes": ["identitate", "leadership", "familie"]
+  },
+  {
+    "title": "Maus",
+    "summary": "Art Spiegelman transformă mărturia Holocaustului într-un roman grafic memorabil.",
+    "themes": ["memorie", "traumă", "istorie"]
+  },
+  {
+    "title": "1984",
+    "summary": "Orwell descrie o dictatură totală în care limbajul devine instrument de control.",
+    "themes": ["totalitarism", "supraveghere", "libertate"]
+  },
+  {
+    "title": "Minunata lume nouă",
+    "summary": "Huxley imaginează o fericire impusă prin condiționare și droguri.",
+    "themes": ["tehnocrație", "conformism", "liber arbitru"]
+  },
+  {
+    "title": "Fahrenheit 451",
+    "summary": "Într-o societate unde cărțile ard, un pompier se revoltă.",
+    "themes": ["cenzură", "cunoaștere", "rebeliune"]
+  },
+  {
+    "title": "Povestea slujitoarei",
+    "summary": "O femeie luptă pentru libertate într-un regim teocratic.",
+    "themes": ["patriarhat", "control", "rezistență"]
+  },
+  {
+    "title": "Jocurile foamei",
+    "summary": "Adolescenți forțați să se lupte într-un spectacol mortal.",
+    "themes": ["opresiune", "mediatizare", "sacrificiu"]
+  },
+  {
+    "title": "Harry Potter și piatra filozofală",
+    "summary": "Un băiat descoperă că e vrăjitor și intră într-o lume magică.",
+    "themes": ["prietenie", "curaj", "alegere"]
+  },
+  {
+    "title": "Micul Prinț",
+    "summary": "O parabolă despre inocență, prietenie și sens.",
+    "themes": ["copilărie", "imaginație", "iubire"]
+  },
+  {
+    "title": "Alice în Țara Minunilor",
+    "summary": "O călătorie absurdă ce răstoarnă logica lumii.",
+    "themes": ["nonsens", "identitate", "creștere"]
+  },
+  {
+    "title": "Un veac de singurătate",
+    "summary": "Saga familiei Buendía într-un Macondo plin de miraculos.",
+    "themes": ["timp", "destin", "magical realism"]
+  },
+  {
+    "title": "Casa spiritelor",
+    "summary": "Trei generații marcate de iubiri și convulsii politice în Chile.",
+    "themes": ["memorie", "clasă", "politică"]
+  },
+  {
+    "title": "Lucrurile se destramă",
+    "summary": "Chinua Achebe despre ciocnirea tradiției cu colonialismul.",
+    "themes": ["tradiție", "schimbare", "identitate"]
+  },
+  {
+    "title": "Jumătate de soare galben",
+    "summary": "O familie nigeriană în vâltoarea războiului din Biafra.",
+    "themes": ["război", "dragoste", "loialitate"]
+  },
+  {
+    "title": "Norwegian Wood",
+    "summary": "Murakami surprinde melancolia tinereții și a iubirii pierdute.",
+    "themes": ["singurătate", "moarte", "iubire"]
+  },
+  {
+    "title": "Vânătorii de zmeie",
+    "summary": "Prieteni despărțiți de vină și istorie într-un Kabul schimbat.",
+    "themes": ["prietenie", "iertare", "exil"]
+  },
+  {
+    "title": "Maestrul și Margareta",
+    "summary": "Diavolul vizitează Moscova și tulbură o lume dublă.",
+    "themes": ["satiră", "bine vs rău", "libertate"]
+  },
+  {
+    "title": "Maitreyi",
+    "summary": "Mircea Eliade relatează o iubire imposibilă între culturi.",
+    "themes": ["iubire", "diferențe culturale", "memorie"]
+  },
+  {
+    "title": "Ultima noapte de dragoste, întâia noapte de război",
+    "summary": "Camil Petrescu juxtapune criza iubirii cu experiența frontului.",
+    "themes": ["geluzie", "autenticitate", "război"]
+  },
+  {
+    "title": "Mara",
+    "summary": "Ioan Slavici despre ambiție, comerț și morală în Ardealul secolului XIX.",
+    "themes": ["familie", "ban", "moralitate"]
+  },
+  {
+    "title": "Așteptându-l pe Godot",
+    "summary": "Beckett condensează absurdul așteptării fără sens.",
+    "themes": ["absurd", "timp", "existență"]
+  },
+  {
+    "title": "O casă de păpuși",
+    "summary": "Ibsen pune sub lupă rolurile de gen și libertatea personală.",
+    "themes": ["emancipare", "căsnicie", "adevăr"]
+  },
+  {
+    "title": "Prizonierul din Azkaban",
+    "summary": "Un fugitiv misterios schimbă destinul celor de la Hogwarts.",
+    "themes": ["frică", "prietenie", "timp"]
+  },
+  {
+    "title": "Drumul",
+    "summary": "Tată și fiu străbat un peisaj post-apocaliptic cenușiu.",
+    "themes": ["supraviețuire", "paternitate", "speranță"]
+  },
+  {
+    "title": "Ferma animalelor",
+    "summary": "O fabulă politică despre revoluție și corupția puterii.",
+    "themes": ["totalitarism", "propagandă", "trădare"]
+  },
+  {
+    "title": "Catch-22",
+    "summary": "Războiul ca absurditate birocratică și buclă fără ieșire.",
+    "themes": ["satiră", "război", "nebunie"]
+  },
+  {
+    "title": "Meditări",
+    "summary": "Marcus Aurelius despre stoicism și viața virtuoasă.",
+    "themes": ["filozofie", "autocontrol", "etica"]
+  },
+  {
+    "title": "Republica",
+    "summary": "Platon discută justiția și idealul politic.",
+    "themes": ["justiție", "utopie", "cunoaștere"]
+  },
+  {
+    "title": "Așa grăit-a Zarathustra",
+    "summary": "Nietzsche proclamă depășirea omului și răsturnarea valorilor.",
+    "themes": ["morală", "individualism", "transcendență"]
+  },
+  {
+    "title": "Camera lui Giovanni",
+    "summary": "James Baldwin despre iubire, rușine și adevăr interior la Paris.",
+    "themes": ["identitate", "sexualitate", "curaj"]
+  }]

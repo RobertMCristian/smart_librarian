@@ -1,0 +1,124 @@
+[
+  {
+    "title": "1984",
+    "summary": "A dystopian society under total surveillance and ideological control. Winston Smith quietly rebels in search of truth and freedom.",
+    "themes": [
+      "dystopia",
+      "surveillance",
+      "totalitarianism",
+      "freedom",
+      "control"
+    ]
+  },
+  {
+    "title": "The Hobbit",
+    "summary": "Bilbo Baggins joins a quest to reclaim a dwarven treasure from the dragon Smaug, discovering courage and friendship on the way.",
+    "themes": [
+      "adventure",
+      "friendship",
+      "courage",
+      "fantasy",
+      "journey"
+    ]
+  },
+  {
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "summary": "An orphan discovers he is a wizard and enters Hogwarts, where he forges friendships and faces a dark threat tied to his past.",
+    "themes": [
+      "friendship",
+      "magic",
+      "coming-of-age",
+      "good vs evil"
+    ]
+  },
+  {
+    "title": "The Fellowship of the Ring",
+    "summary": "Frodo inherits a perilous ring and sets out with allies to destroy it before darkness conquers Middle-earth.",
+    "themes": [
+      "friendship",
+      "sacrifice",
+      "adventure",
+      "temptation",
+      "fantasy"
+    ]
+  },
+  {
+    "title": "To Kill a Mockingbird",
+    "summary": "In the racially divided American South, Scout Finch learns about justice and empathy as her father defends a Black man falsely accused.",
+    "themes": [
+      "justice",
+      "empathy",
+      "racism",
+      "coming-of-age"
+    ]
+  },
+  {
+    "title": "The Catcher in the Rye",
+    "summary": "Holden Caulfield wanders New York after leaving school, wrestling with alienation and the loss of innocence.",
+    "themes": [
+      "alienation",
+      "identity",
+      "adolescence"
+    ]
+  },
+  {
+    "title": "Brave New World",
+    "summary": "A technologically engineered society trades freedom for stability; individuality clashes with conditioning and hedonism.",
+    "themes": [
+      "dystopia",
+      "technology",
+      "control",
+      "individuality"
+    ]
+  },
+  {
+    "title": "The Name of the Wind",
+    "summary": "Kvothe recounts his life, from street survival to a legendary university, seeking knowledge and the truth about the Chandrian.",
+    "themes": [
+      "music",
+      "magic",
+      "identity",
+      "revenge",
+      "coming-of-age"
+    ]
+  },
+  {
+    "title": "The Book Thief",
+    "summary": "In Nazi Germany, young Liesel finds solace in stolen books and the power of words, as Death narrates her story.",
+    "themes": [
+      "war",
+      "death",
+      "friendship",
+      "power of words"
+    ]
+  },
+  {
+    "title": "The Alchemist",
+    "summary": "A shepherd follows a prophetic dream across the desert, learning to listen to omens and pursue his Personal Legend.",
+    "themes": [
+      "destiny",
+      "self-discovery",
+      "spirituality",
+      "journey"
+    ]
+  },
+  {
+    "title": "War and Peace",
+    "summary": "Aristocratic families navigate love, loss, and philosophy amid Napoleon's invasion of Russia.",
+    "themes": [
+      "war",
+      "history",
+      "love",
+      "fate"
+    ]
+  },
+  {
+    "title": "The Art of War",
+    "summary": "Ancient Chinese treatise on strategy and leadership, emphasizing preparation, deception, and flexibility.",
+    "themes": [
+      "strategy",
+      "leadership",
+      "discipline"
+    ]
+  }
+]
